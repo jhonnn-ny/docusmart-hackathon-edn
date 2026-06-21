@@ -74,8 +74,8 @@ lambda/                   Código das Lambdas (1 pasta por função)
   delete-sinistro/          DELETE — LGPD (remove dados + arquivos)
   chat/                     POST /chat — agente SAC (Converse + RAG)
 step-functions/           pipeline.asl.json — definição do Step Functions
-scripts/                  seed_clean.py — limpa a base e popula apólices
-docs/                     ARQUITETURA.md · SERVICOS-AWS.md · CUSTOS.md · roteiro-testes.md
+scripts/                  seed_clean.py · cloudwatch_dashboard.py · stress_test.py
+docs/                     ARQUITETURA.md · DIAGRAMA.md · SERVICOS-AWS.md · CUSTOS.md · roteiro-testes.md
 ```
 
 ---
@@ -97,9 +97,11 @@ Variáveis em `.env.example` (a base da API tem fallback embutido).
 - **Tabela DynamoDB:** `docusmart-idp-grupo-5-documents` (single-table)
 - **Bucket S3:** `docusmart-idp-grupo-5-docs`
 - **Step Functions:** `docusmart-idp-grupo-5-pipeline`
+- **CloudWatch Dashboard:** `docusmart-idp-grupo-5` (gerado por `scripts/cloudwatch_dashboard.py`)
 
 Deploy das Lambdas e detalhes em [`lambda/README.md`](lambda/README.md).
 Arquitetura e regras de negócio em [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md).
+Diagrama (Mermaid) em [`docs/DIAGRAMA.md`](docs/DIAGRAMA.md).
 Serviços AWS (onde/porquê de cada um) em [`docs/SERVICOS-AWS.md`](docs/SERVICOS-AWS.md).
 Estimativa de custos (pay-per-use) em [`docs/CUSTOS.md`](docs/CUSTOS.md).
 Roteiro de testes em [`docs/roteiro-testes.md`](docs/roteiro-testes.md).
